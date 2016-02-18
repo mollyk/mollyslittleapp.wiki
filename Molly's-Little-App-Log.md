@@ -17,3 +17,9 @@ and then ran npm install
 
 git add .
 git commit -m "Initial Commit"
+
+added config
+
+pulled master branch locally
+
+**TIL: yield can only be used in a generator**
